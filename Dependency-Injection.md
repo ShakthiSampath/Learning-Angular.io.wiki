@@ -17,20 +17,20 @@
 
 #### _Code Snippet_
 
-- *Without DI*
+##### *Without DI*
 
-   ` public engine: Engine;`
-    `public tires: Tires;`
-    `public description = 'No DI';`
+    public engine: Engine;
+    public tires: Tires;
+    public description = 'No DI';
 
-    `constructor() {`
-     `this.engine = new Engine();`
-     `this.tires = new Tires();`
-    `}`
+    constructor() {
+     this.engine = new Engine();
+     this.tires = new Tires();
+    }
 
-- *With DI*
+##### *With DI*
 
-    `public description = 'DI';`
-    `constructor(public engine: Engine, public tires: Tires) { }`
+    public description = 'DI';
+    constructor(public engine: Engine, public tires: Tires) { }
 
 ***
