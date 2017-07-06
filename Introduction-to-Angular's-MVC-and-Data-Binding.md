@@ -3,13 +3,13 @@
 #### Angular uses MVC 
 1. What is Model - View - Controller
    - MVC - An Architectural Pattern 
-     - Model:
-        - Main Component - application behaviour
-        - Manages data,logic and rules 
-     - View:
-        - User Interface
-     - Controller:
-        - converts for Model and View - Interpreter
+   - Model:
+     - Main Component - application behaviour
+     - Manages data,logic and rules 
+   - View:
+     - User Interface
+   - Controller:
+     - converts for Model and View - Interpreter
  
 #### Data Binding Introduction
 1. What is Data Binding
