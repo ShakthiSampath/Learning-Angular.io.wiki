@@ -11,6 +11,8 @@
    - Controller:
      - Accepts Input and converts it to command for Model and View - Interpreter
  
+***
+
 #### Data Binding Introduction
 1. What is Data Binding
      - Automatic Synchronization of model and view components
@@ -25,6 +27,9 @@
        - How is it done?
        - Advantages
 
+
+***
+
 #### Code Snippet
 
     <li>{{hero.name}}</li>
@@ -34,3 +39,5 @@
    - Interpolation
    - Property Binding
    - Event Binding
+
+***
