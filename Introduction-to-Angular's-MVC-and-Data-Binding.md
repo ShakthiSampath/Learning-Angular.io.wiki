@@ -26,4 +26,11 @@
                - Advantages
 
 #### Code Snippet
-    
+
+    <li>{{hero.name}}</li>
+    <hero-detail [hero]="selectedHero"></hero-detail>
+    <li (click)="selectHero(hero)"></li>
+
+   - Interpolation
+   - Property Binding
+   - Event Binding
