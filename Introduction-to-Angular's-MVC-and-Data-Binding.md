@@ -1,7 +1,7 @@
 # *Data-Binding*
 
 #### Angular uses MVC 
-1. what is Model - View - Controller
+1. What is Model - View - Controller
    - MVC - An Architectural Pattern 
      - Model:
         - Main Component - application behaviour
