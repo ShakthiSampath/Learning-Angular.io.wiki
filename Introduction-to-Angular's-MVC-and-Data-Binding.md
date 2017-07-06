@@ -12,7 +12,7 @@
                  - converts for Model and View - Interpreter
  
 #### Data Binding Introduction
-    1. What is data binding
+    1. What is Data Binding
          - Automatic Synchronization of model and view components
          - Angular's implementation shows it as a single source
          - Whenever model changes view changes 
