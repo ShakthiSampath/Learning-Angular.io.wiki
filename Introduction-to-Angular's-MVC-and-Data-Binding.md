@@ -9,7 +9,7 @@
    - View:
      - User Interface
    - Controller:
-     - converts for Model and View - Interpreter
+     - Accepts Input and converts it to command for Model and View - Interpreter
  
 #### Data Binding Introduction
 1. What is Data Binding
